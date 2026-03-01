@@ -19,6 +19,7 @@ Different companies have differing definitions of what the tech lead role looks 
 - [Coaching and Mentoring](topics/CoachingAndMentoring.md)
 - [Interviewing, Hiring and Onboarding](topics/InterviewingAndHiring.md)
 - [AI Interview Coach](https://em-tools.io/interview-prep) - Voice-based AI behavioral interview practice for engineering managers and software engineers
+- [Blog for Engineering Managers](https://blog4ems.com) - Practical guidance, templates, and resources for engineering managers
 - [Facilitation](topics/Facilitation.md)
 - [Teaching](topics/Teaching.md)
 
